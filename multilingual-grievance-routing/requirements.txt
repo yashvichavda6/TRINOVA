@@ -1,0 +1,11 @@
+Flask
+joblib
+SpeechRecognition
+numpy
+pandas
+scikit-learn
+deep-translator
+python-dotenv
+twilio
+pydub
+google-auth
