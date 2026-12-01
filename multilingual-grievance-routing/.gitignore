@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+database.db
+uploads/*
+model.pkl
+vectorizer.pkl
